@@ -1,0 +1,9 @@
+This is a git sample file
+for demo purposes
+like 
+orange
+apple
+banana
+grapes
+mango
+pomogranate
